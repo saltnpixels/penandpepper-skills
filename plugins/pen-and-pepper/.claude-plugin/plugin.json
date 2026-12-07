@@ -1,0 +1,12 @@
+{
+  "name": "pen-and-pepper",
+  "version": "0.1.0",
+  "description": "Read and edit notes in a Pen & Pepper project: sections, columns, callouts, images, text formatting and binder organizing.",
+  "author": {
+    "name": "Pen & Pepper",
+    "url": "https://penandpepper.app"
+  },
+  "homepage": "https://penandpepper.app",
+  "repository": "https://github.com/saltnpixels/penandpepper-skills",
+  "keywords": ["pen-and-pepper", "writing", "markdown", "notes", "manuscript"]
+}
