@@ -8,5 +8,12 @@
   },
   "homepage": "https://penandpepper.app",
   "repository": "https://github.com/saltnpixels/penandpepper-skills",
-  "keywords": ["pen-and-pepper", "writing", "markdown", "notes", "manuscript"]
+  "license": "MIT",
+  "keywords": [
+    "pen-and-pepper",
+    "writing",
+    "markdown",
+    "notes",
+    "manuscript"
+  ]
 }
